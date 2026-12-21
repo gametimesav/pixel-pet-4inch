@@ -1,0 +1,10 @@
+secrets.yaml
+**/secrets.yaml
+.esphome/
+**/.esphome/
+.pio/
+**/.pio/
+__pycache__/
+*.bin
+*.elf
+*.map
